@@ -1,0 +1,9 @@
+{
+  "name": "tien-tro",
+  "version": "1.0.0",
+  "description": "Tính tiền phòng trọ hằng tháng trên điện thoại: ghi số điện nước, chia đúng hóa đơn điện, phiếu có mã VietQR, theo dõi ai đã trả.",
+  "license": "MIT",
+  "author": "HieuDev9999",
+  "scripts": { "test": "node --test", "build": "node build.mjs" },
+  "devDependencies": { "jsdom": "^31.3.0", "jsqr": "^1.4.0" }
+}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tiền Trọ: ghi số điện nước, tính tiền phòng, thu bằng mã QR</title>
+<meta name="description" content="Tính tiền phòng trọ hằng tháng ngay trên điện thoại: ghi số điện nước, chia đúng hóa đơn điện, gửi phiếu có mã VietQR, theo dõi ai đã trả. Không tài khoản, không gửi dữ liệu đi đâu.">
+<meta name="theme-color" content="#123745">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317404f'/%3E%3Crect x='10' y='7' width='12' height='18' fill='%23ffd76f'/%3E%3Cpath d='M16 7v18M10 16h12' stroke='%23f8ebc4' stroke-width='1.6'/%3E%3Cpath d='M4.5 8l5-1.5v19l-5-1.5zM27.5 8l-5-1.5v19l5-1.5z' fill='%233f8263'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#panel">Tới phần nhập liệu</a>
+<div class="app" id="app" data-view="home">
+  <section class="scene" id="scene" aria-label="Ngôi nhà"><div class="scene-in">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="night" id="night" aria-hidden="true"></div>
+    <div class="far" id="far" aria-hidden="true"></div>
+    <header class="hud">
+      <div class="hud-top">
+        <h1 id="house-name">Tiền Trọ</h1>
+        <div class="month-nav" role="group" aria-label="Chọn tháng">
+          <button type="button" class="ic" id="prev" aria-label="Tháng trước"></button>
+          <strong id="month" aria-live="polite"></strong>
+          <button type="button" class="ic" id="next" aria-label="Tháng sau"></button>
+        </div>
+      </div>
+      <div class="till" id="till">
+        <p id="till-label">Đã thu</p>
+        <div class="odo odo-big" id="odo" aria-hidden="true"></div>
+        <span class="sr" id="odo-sr"></span>
+        <p id="till-sub"></p>
+      </div>
+      <div class="sample" id="sample"></div>
+    </header>
+    <div class="stage" id="stage">
+      <div class="house" id="house"></div>
+    </div>
+    <div class="street" aria-hidden="true"></div>
+  </div></section>
+  <nav class="dock" id="dock" aria-label="Các phần"></nav>
+  <main class="panel" id="panel" tabindex="-1"><noscript><p>Trang này cần JavaScript để tính tiền. Hãy bật JavaScript rồi mở lại.</p></noscript></main>
+</div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<script src="lib/qrcode-generator.js"></script>
+<script src="lib/vietqr.js"></script>
+<script src="lib/xlsx-lite.js"></script>
+<script src="lib/motion.js"></script>
+<script src="core.js"></script>
+<script src="art.js"></script>
+<script src="billimage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
