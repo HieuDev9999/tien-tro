@@ -4,6 +4,12 @@ Công cụ tính tiền phòng trọ hằng tháng cho nhà từ 1 đến 40 ph�
 
 Màn hình chính là ngôi nhà của bạn, vẽ theo đúng số phòng. Cửa sổ tối là chưa ghi số. Đèn mờ là đã có phiếu. Đèn sáng là đã trả. Giấy đỏ dán trên cửa là còn nợ. Ô nào cũng có chữ đi kèm, không chỉ dựa vào màu.
 
+![Nhà trọ mẫu trong tháng 12](docs/man-hinh.jpg)
+
+Trên điện thoại:
+
+<img src="docs/dien-thoai.jpg" width="300" alt="Trên điện thoại">
+
 ## Làm được gì
 
 - Ghi số điện nước lần lượt từng phòng, có sẵn số cũ. Gõ số nhỏ hơn tháng trước thì công cụ hỏi: gõ nhầm, đã thay đồng hồ, hay đồng hồ chạy hết vòng số. Số tăng vọt so với trung bình thì phải xác nhận.
